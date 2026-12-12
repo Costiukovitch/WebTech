@@ -2,43 +2,200 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>Главная страница</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CTRL+Z — Объединение разработчиков игр</title>
     <link rel="stylesheet" href="src/assets/styles/style.css">
 </head>
 <body>
-    <header class="container">
-        <img src="src/assets/img/logo.jpg" alt="Логотип объединения" width="150">
+    <header class="container site-header">
+        <img src="src/assets/img/logo.jpg" alt="Логотип объединения CTRL+Z" width="150">
         
-              <nav class="breadcrumbs">
-                    <ul>
-                        <li><a href="index.html" class="breadcrumb-link">Главная</a></li>
-                        <li><a href="contacts.html" class="breadcrumb-link">Контакты</a></li>
-                    </ul>
-                </nav>
+        <nav class="main-nav" aria-label="Главное меню">
+            <ul>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#projects">Проекты</a></li>
+                <li><a href="#stages">Этапы</a></li>
+                <li><a href="#team">Команда</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </nav>
+        
+        <nav class="breadcrumbs">
+            <ul>
+                <li><a href="index.html" class="breadcrumb-link">Главная</a></li>
+                <li><a href="contacts.html" class="breadcrumb-link">Контакты</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <main class="container">
-        <h1 class="main-title">Добро пожаловать</h1>
-
-        <p class="text-content">Мы рады приветствовать вас на сайте нашего объединения. Здесь вы найдете всю необходимую информацию о нашей деятельности.</p>
-
-        <h3 class="section-title">Наши проекты</h3>
+    <main>
+        <section class="hero-section container" id="about">
+            <h1 class="main-title">Разработка игр любой сложности</h1>
+            <p class="text-content">Мы создаём игры, которые вдохновляют. От идеи до релиза — полный цикл разработки.</p>
+            
+            <div class="hero-form-wrapper">
+                <h2 class="section-title">Оставьте заявку</h2>
+                <form action="#" class="hero-form">
+                    <div class="form-group">
+                        <label for="hero-name">Имя</label>
+                        <input type="text" id="hero-name" class="form-input" placeholder="Ваше имя">
+                    </div>
+                    <div class="form-group">
+                        <label for="hero-email">Email</label>
+                        <input type="email" id="hero-email" class="form-input" placeholder="email@example.com">
+                    </div>
+                    <button type="submit" class="submit-btn">Отправить</button>
+                </form>
+            </div>
+        </section>
 
         <hr>
 
-        <h4>Вместе обучаемся создавать игры.</h4>
-
-        <p class="text-content">Наши члены объединения собираются в команды и разрабатывают игры.</p>
+        <section class="tech-section container" id="tech">
+            <h2 class="section-title">Технологии, которые мы используем</h2>
+            
+            <article class="tech-block">
+                <h3 class="sub-title">Web</h3>
+                <p class="text-content">HTML, CSS, JavaScript, React, Vue.js, Node.js</p>
+            </article>
+            
+            <article class="tech-block">
+                <h3 class="sub-title">Game Dev</h3>
+                <p class="text-content">Unity, Unreal Engine, Godot, C#, C++</p>
+            </article>
+            
+            <article class="tech-block">
+                <h3 class="sub-title">Mobile</h3>
+                <p class="text-content">Swift, Kotlin, Flutter, React Native</p>
+            </article>
+        </section>
 
         <hr>
 
-        <h3 class="section-title">Почему мы крутые?</h3>
+        <section class="projects-section container" id="projects">
+            <h2 class="section-title">Проекты, которыми мы гордимся</h2>
+            
+            <article class="project-card">
+                <h3 class="sub-title">Название игры 1, потом допишу</h3>
+                <p class="text-content">Описание проекта. Жанр, платформа, особенности.</p>
+                <ul>
+                    <li>Платформа: PC</li>
+                    <li>Жанр: RPG</li>
+                    <li>Год: 2024</li>
+                </ul>
+                <img src="src/assets/img/project1.png" alt="Скриншот игры 1" width="300">
+            </article>
+            
+            <article class="project-card">
+                <h3 class="sub-title">Название игры 2, тоже потом</h3>
+                <p class="text-content">Описание проекта. Жанр, платформа, особенности.</p>
+                <ul>
+                    <li>Платформа: Mobile</li>
+                    <li>Жанр: Puzzle</li>
+                    <li>Год: 2025</li>
+                </ul>
+                <img src="src/assets/img/project2.png" alt="Скриншот игры 2" width="300">
+            </article>
+        </section>
 
-        <p class="text-content">Мы участвуем в соревнованиях, пишем сюжеты со смыслом, работаем вместе.</p>
         <hr>
+
+        <section class="stages-section container" id="stages">
+            <h2 class="section-title">Этапы разработки игры</h2>
+            
+            <article class="stage-card">
+                <h3 class="sub-title">Анализ</h3>
+                <p class="text-content">Изучаем требования, составляем ТЗ, определяем целевую аудиторию.</p>
+            </article>
+            
+            <article class="stage-card">
+                <h3 class="sub-title">Дизайн</h3>
+                <p class="text-content">Создаём концепт-арты, прорабатываем UI/UX, рисуем прототипы.</p>
+            </article>
+            
+            <article class="stage-card">
+                <h3 class="sub-title">Разработка</h3>
+                <p class="text-content">Пишем код, создаём ассеты, интегрируем системы.</p>
+            </article>
+            
+            <article class="stage-card">
+                <h3 class="sub-title">Тестирование</h3>
+                <p class="text-content">Ищем баги, проводим баланс-тесты, оптимизируем производительность.</p>
+            </article>
+            
+            <article class="stage-card">
+                <h3 class="sub-title">Релиз</h3>
+                <p class="text-content">Публикуем в сторах, запускаем маркетинг, собираем фидбек.</p>
+            </article>
+            
+            <article class="stage-card">
+                <h3 class="sub-title">Поддержка</h3>
+                <p class="text-content">Выпускаем патчи, добавляем контент, отвечаем на вопросы игроков.</p>
+            </article>
+        </section>
+
+        <hr>
+
+        <section class="team-section container" id="team">
+            <h2 class="section-title">Наша команда</h2>
+            <p class="text-content">Мы — объединение студентов и молодых разработчиков, которые любят создавать игры.</p>
+            
+            <div class="team-stats">
+                <p class="text-content"><strong>69</strong> участников</p>
+                <p class="text-content"><strong>~10</strong> проектов</p>
+                <p class="text-content"><strong>1 год</strong> опыта</p>
+            </div>
+            
+            <img src="src/assets/img/logo.jpg" alt="Фото команды" width="400">
+        </section>
+
+        <hr>
+
+        <section class="faq-section container" id="faq">
+            <h2 class="section-title">Часто задаваемые вопросы</h2>
+            
+            <article class="faq-item">
+                <h3 class="sub-title">Как вступить в объединение?</h3>
+                <p class="text-content">Заполните анкету по ссылке в подвале сайта. Мы рассмотрим вашу заявку в течение недели.</p>
+            </article>
+            
+            <article class="faq-item">
+                <h3 class="sub-title">Нужен ли опыт программирования?</h3>
+                <p class="text-content">Нет, мы обучаем с нуля. Главное — желание учиться и работать в команде.</p>
+            </article>
+            
+            <article class="faq-item">
+                <h3 class="sub-title">Сколько времени нужно уделять?</h3>
+                <p class="text-content">Минимум 5-10 часов в неделю. Мы гибко подходим к графику участников.</p>
+            </article>
+        </section>
+
+        <hr>
+
+        <section class="discuss-section container">
+            <h2 class="section-title">Обсудим ваш проект?</h2>
+            <p class="text-content">Расскажите о вашей идее, и мы поможем её реализовать.</p>
+            
+            <form action="#" class="discuss-form">
+                <div class="form-group">
+                    <label for="discuss-name">Имя</label>
+                    <input type="text" id="discuss-name" class="form-input" placeholder="Ваше имя">
+                </div>
+                <div class="form-group">
+                    <label for="discuss-phone">Телефон</label>
+                    <input type="tel" id="discuss-phone" class="form-input" placeholder="+7 (___) ___-__-__">
+                </div>
+                <div class="form-group">
+                    <label for="discuss-message">Сообщение</label>
+                    <textarea id="discuss-message" class="form-input" rows="5" placeholder="Расскажите о проекте"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Обсудить проект</button>
+            </form>
+        </section>
     </main>
 
-    <footer class="container">
+    <footer class="container site-footer">
         <h3 class="section-title">Как вступить?</h3>
         <p class="text-content">Нужно заполнить анкету: <a href="https://vk.ru/app5619682_-235682236">ссылка на анкету</a></p>
         <hr>
@@ -54,6 +211,5 @@
         <hr>
         <p class="text-content">Все права защищены</p>
     </footer>
-
 </body>
 </html>
