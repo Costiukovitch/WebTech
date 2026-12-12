@@ -40,9 +40,9 @@
 
 @font-face {
     font-family: "Open Sans";
-    src: local('Open'), local('OpenSans-Bold'), local('OpenSans Bold')
-        url("/fonts/OpenSans-Bold.woff2") format("woff2"),
-        url("/fonts/OpenSans-Bold.woff") format("woff");
+    src: local('Open'), local('OpenSans-Bold'), local('OpenSans Bold'),
+       url("/fonts/OpenSans-Bold.woff2") format("woff2"),
+       url("/fonts/OpenSans-Bold.woff") format("woff");
     font-weight: 700;
     font-style: normal;
 }

@@ -2,15 +2,13 @@
 @import "./fonts.css";
 @import "./utils.css";
 
-.test {
-    color: yellow !important;
+
+/* Ограничивающий контейнер для всего контента */
+.container {
+    max-width: 1280px; 
+    margin: 0 auto;    
+    padding: 0 20px;  
 }
-
-.test {
-    color: red !important;
-}
-
-
 
 /*Параграфы*/
 .text-content {
@@ -47,10 +45,15 @@
 
 /* Поля ввода */
 .form-input {
+    width: 100%;
+    display: block;
+    padding: 15px;
     border: 1px solid #356EAD;
-    box-sizing: border-box;
     border-radius: 10px;
+    box-sizing: border-box;
     opacity: 0.4;
+    font-family: "Open Sans", sans-serif;
+    background-color: #fff;
 }
 
 /* Кнопка Submit */
@@ -66,22 +69,49 @@
     text-transform: uppercase;
 }
 
-/* Хлебные крошки, так и не понял, почему у этого именно такое название */
+/* Хлебные крошки */
 .breadcrumbs {
     display: flex;
     margin-bottom: 40px;
     align-items: center;
 }
 
+.breadcrumbs ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.breadcrumbs li {
+    margin: 0;
+    padding: 0;
+    position: relative;
+}
+
+/* Наложение кнопок друг на друга */
+.breadcrumbs li:not(:first-child) {
+    margin-left: -30px; 
+}
+
+.breadcrumbs li:nth-child(1) { z-index: 1; }
+.breadcrumbs li:nth-child(2) { z-index: 2; }
+
 .breadcrumb-link {
+    display: inline-block;
     background: linear-gradient(to bottom, #e0f2f1 0%, #b2dfdb 100%);
     color: #004d40;
     text-decoration: none;
-    padding: 10px 25px;
+    padding: 12px 30px;
     border-radius: 25px;
     font-weight: 500;
     border: 1px solid #80cbc4;
+    position: relative;
+    white-space: nowrap;
+    transition: transform 0.2s ease;
 }
+
+/* Хлебные крошки */
 
 /* Фон формы */
 
@@ -91,21 +121,11 @@
     margin: 0 auto; 
     padding: 40px;
     border-radius: 20px;
-    background-image: url('/src/assets/img/background_contacts.jpg'); 
+    background-image: url('../img/background_contacts.jpg'); 
+    background-size: cover;
+    background-position: center;
 }
 
 .form-group {
     margin-bottom: 20px;
-}
-
-.form-input {
-    width: 100%;       
-    display: block;
-    border: 1px solid #356EAD;
-    box-sizing: border-box;
-    border-radius: 10px;
-    opacity: 0.4;
-    padding: 15px;
-    font-family: "Open Sans", sans-serif;
-    background-color: #fff;
 }
