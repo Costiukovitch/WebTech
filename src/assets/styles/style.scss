@@ -1,0 +1,450 @@
+$primary-color: #1F3F68;
+$accent-color: #5A98D0;
+$accent-hover: #4a88c0;
+$bg-light: #f5f7fa;
+$bg-gradient: linear-gradient(135deg, #f5f7fa 0%, #e4ecf7 100%);
+$container-width: 1280px;
+$border-color: #356EAD;
+
+$bp-tablet: 768px;
+$bp-desktop: 1280px;
+
+@mixin tablet {
+    @media (min-width: $bp-tablet) {
+        @content;
+    }
+}
+
+@mixin desktop {
+    @media (min-width: $bp-desktop) {
+        @content;
+    }
+}
+
+@mixin card-shadow {
+    background: #FFFFFF;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+@import "./global.css";
+@import "./fonts.css";
+@import "./utils.css";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: "Inter", sans-serif;
+    color: $primary-color;
+}
+
+main {
+    flex: 1;
+}
+
+.container {
+    max-width: $container-width;
+    margin: 0 auto;
+    padding: 0 20px;
+    width: 100%;
+}
+
+.site-header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+    background: #FFFFFF;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+
+    .header-inner {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+
+        @include tablet {
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+    }
+
+    .logo {
+        font-size: 20px;
+        font-weight: 700;
+        color: $primary-color;
+        text-align: center;
+
+        @include tablet {
+            text-align: left;
+        }
+    }
+
+    .main-nav .nav-list {
+        display: flex;
+        flex-direction: column;
+        list-style: none;
+        gap: 10px;
+        text-align: center;
+
+        @include tablet {
+            flex-direction: row;
+            gap: 20px;
+        }
+
+        a {
+            text-decoration: none;
+            color: $primary-color;
+            font-weight: 500;
+            transition: color 0.2s;
+
+            &:hover {
+                color: $accent-color;
+            }
+        }
+    }
+
+    .header-contacts {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        font-size: 12px;
+        text-align: center;
+
+        @include tablet {
+            flex-direction: row;
+            font-size: 14px;
+        }
+
+        a {
+            color: $primary-color;
+            text-decoration: none;
+        }
+    }
+}
+
+.hero-section {
+    background: $bg-gradient;
+    padding: 100px 0 60px;
+    position: relative;
+    overflow: hidden; 
+
+    @include tablet {
+        padding: 120px 0 80px;
+    }
+
+    .hero-inner {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        position: relative;
+        z-index: 2; 
+
+        @include tablet {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+    }
+
+    .hero-content {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .hero-title {
+        font-size: 28px;
+        line-height: 1.2;
+        color: $primary-color;
+
+        @include tablet {
+            font-size: 36px;
+        }
+
+        @include desktop {
+            font-size: 48px;
+        }
+    }
+
+    .highlight {
+        color: $accent-color;
+        font-weight: 700;
+    }
+
+    .hero-subtitle {
+        font-size: 16px;
+        line-height: 26px;
+        color: $primary-color;
+    }
+
+    .hero-form {
+        @include card-shadow;
+        padding: 20px;
+        margin-top: 20px;
+
+        .form-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: $primary-color;
+        }
+
+        .form-row {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+
+            @include tablet {
+                flex-direction: row;
+            }
+        }
+
+        .form-field {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            flex: 1;
+
+            label {
+                font-size: 14px;
+                font-weight: 500;
+                color: $primary-color;
+            }
+        }
+
+        .form-input {
+            padding: 12px 15px;
+            border: 1px solid $border-color;
+            border-radius: 10px;
+            font-size: 16px;
+            font-family: "Inter", sans-serif;
+        }
+
+        .submit-btn {
+            background: $accent-color;
+            color: #FFFFFF;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            transition: background 0.2s;
+
+            @include tablet {
+                width: auto;
+            }
+
+            &:hover {
+                background: $accent-hover;
+            }
+        }
+    }
+}
+
+.hero-bg-columns {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 45%;
+    height: 100%;
+    display: flex;
+    z-index: 1;
+
+    .bg-column {
+        flex: 1;
+        height: 100%;
+        background-repeat: repeat-y;
+        background-size: contain;  
+        background-position: center top;
+    }
+
+    .bg-column-left {
+        background-image: url('../img/column-left.webp');
+        animation: scrollDown 25s linear infinite;
+    }
+
+    .bg-column-right {
+        background-image: url('../img/column-right.webp');
+        animation: scrollUp 25s linear infinite;
+    }
+}
+
+@keyframes scrollDown {
+    from { background-position: 0 0; }
+    to   { background-position: 0 1000px; }
+}
+
+@keyframes scrollUp {
+    from { background-position: 0 0; }
+    to   { background-position: 0 -1000px; }
+}
+
+@media (max-width: #{$bp-tablet - 1px}) {
+    .hero-bg-columns {
+        display: none;
+    }
+}
+
+.tech-section {
+    padding: 60px 0;
+
+    .section-title {
+        font-size: 28px;
+        text-align: center;
+        margin-bottom: 30px;
+        color: $primary-color;
+
+        @include desktop {
+            font-size: 36px;
+        }
+    }
+
+    .tech-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        @include tablet {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        @include desktop {
+            grid-template-columns: 1fr 1fr 300px;
+        }
+    }
+
+    .tech-block {
+        background: $bg-light;
+        padding: 20px;
+        border-radius: 15px;
+
+        h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+            color: $primary-color;
+        }
+    }
+
+    .tech-aside {
+        background: #FFFFFF;
+        border: 2px solid $accent-color;
+        border-radius: 15px;
+        padding: 20px;
+
+        .tech-list {
+            list-style: none;
+
+            li {
+                margin-bottom: 10px;
+            }
+
+            a {
+                text-decoration: none;
+                color: $primary-color;
+                font-weight: 500;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+
+            .arrow {
+                font-size: 20px;
+                color: $accent-color;
+            }
+        }
+    }
+}
+
+.site-footer {
+    background: $primary-color;
+    color: #FFFFFF;
+    padding: 40px 0 20px;
+    margin-top: auto;
+
+    .footer-title {
+        font-size: 24px;
+        text-align: center;
+        margin-bottom: 30px;
+        color: #FFFFFF;
+
+        @include tablet {
+            font-size: 28px;
+        }
+
+        @include desktop {
+            font-size: 32px;
+            margin-bottom: 40px;
+        }
+    }
+
+    .footer-content {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px 20px;
+        margin-bottom: 30px;
+
+        @include tablet {
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        @include desktop {
+            gap: 40px;
+        }
+    }
+
+    .footer-contact {
+        display: flex;
+        gap: 12px;
+        align-items: flex-start;
+
+        .footer-label {
+            font-size: 12px;
+            opacity: 0.7;
+            margin-bottom: 5px;
+            color: #FFFFFF;
+        }
+
+        a, p {
+            color: #FFFFFF;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            margin: 0;
+
+            @include desktop {
+                font-size: 16px;
+            }
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    }
+
+    .footer-copy {
+        text-align: center;
+        opacity: 0.7;
+        font-size: 14px;
+        margin-top: 20px;
+    }
+}
