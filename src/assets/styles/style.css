@@ -2,6 +2,7 @@
 @import "./fonts.css";
 @import "./utils.css";
 
+/* Сброс всего и центровка, без нег скрол появляется */
 * {
     margin: 0;
     padding: 0;
@@ -15,7 +16,7 @@ html, body {
 body {
     display: flex;
     flex-direction: column;
-    min-height: 100vh;
+    min-height: 100%;
     font-family: "Inter", sans-serif;
     color: #1F3F68;
 }
@@ -32,7 +33,7 @@ main {
 }
 
 .site-header {
-    position: fixed;
+    position: fixed; 
     width: 100%;
     top: 0;
     z-index: 100;
@@ -42,24 +43,22 @@ main {
 
 .header-inner {
     display: flex;
-    flex-direction: column;
-    gap: 15px;
-    padding: 15px 0;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    gap: 20px;
 }
 
 .logo {
     font-size: 20px;
     font-weight: 700;
     color: #1F3F68;
-    text-align: center;
 }
 
 .main-nav .nav-list {
     display: flex;
-    flex-direction: column;
     list-style: none;
-    gap: 10px;
-    text-align: center;
+    gap: 25px;
 }
 
 .main-nav .nav-list a {
@@ -75,10 +74,8 @@ main {
 
 .header-contacts {
     display: flex;
-    flex-direction: column;
-    gap: 10px;
-    font-size: 12px;
-    text-align: center;
+    gap: 15px;
+    font-size: 14px;
 }
 
 .header-contacts a {
@@ -88,13 +85,14 @@ main {
 
 .hero-section {
     background: linear-gradient(135deg, #f5f7fa 0%, #e4ecf7 100%);
-    padding: 100px 0 60px;
+    padding: 80px 0;
 }
 
 .hero-inner {
-    display: flex;
-    flex-direction: column;
-    gap: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
 }
 
 .hero-content {
@@ -104,7 +102,7 @@ main {
 }
 
 .hero-title {
-    font-size: 28px;
+    font-size: 48px;
     line-height: 1.2;
     color: #1F3F68;
 }
@@ -122,29 +120,30 @@ main {
 
 .hero-form {
     background: #FFFFFF;
-    padding: 20px;
+    padding: 30px;
     border-radius: 20px;
     box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
     margin-top: 20px;
 }
 
 .form-title {
-    font-size: 18px;
+    font-size: 20px;
     font-weight: 600;
-    margin-bottom: 15px;
+    margin-bottom: 20px;
     color: #1F3F68;
 }
 
 .form-row {
     display: flex;
-    flex-direction: column;
     gap: 15px;
+    align-items: flex-end;
 }
 
 .form-field {
     display: flex;
     flex-direction: column;
     gap: 5px;
+    flex: 1;
 }
 
 .form-field label {
@@ -170,7 +169,7 @@ main {
     font-size: 16px;
     font-weight: 600;
     cursor: pointer;
-    width: 100%;
+    white-space: nowrap;
     transition: background 0.2s;
 }
 
@@ -184,204 +183,10 @@ main {
     display: block;
 }
 
-.tech-section {
-    padding: 60px 0;
-}
-
-.section-title {
-    font-size: 28px;
-    text-align: center;
-    margin-bottom: 30px;
-    color: #1F3F68;
-}
-
-.tech-grid {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-}
-
-.tech-block {
-    background: #f5f7fa;
-    padding: 20px;
-    border-radius: 15px;
-}
-
-.tech-block h3 {
-    font-size: 20px;
-    margin-bottom: 10px;
-    color: #1F3F68;
-}
-
-.tech-aside {
-    background: #FFFFFF;
-    border: 2px solid #5A98D0;
-    border-radius: 15px;
-    padding: 20px;
-}
-
-.tech-list {
-    list-style: none;
-}
-
-.tech-list li {
-    margin-bottom: 10px;
-}
-
-.tech-list a {
-    text-decoration: none;
-    color: #1F3F68;
-    font-weight: 500;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.arrow {
-    font-size: 20px;
-    color: #5A98D0;
-}
-
-/* === FOOTER === */
 .site-footer {
     background: #1F3F68;
     color: #FFFFFF;
-    padding: 40px 0 20px;
+    padding: 20px 0;
     margin-top: auto;
-}
-
-.footer-title {
-    font-size: 24px;
     text-align: center;
-    margin-bottom: 30px;
-    color: #FFFFFF;
-}
-
-.footer-content {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 30px 20px;
-    margin-bottom: 30px;
-}
-
-.footer-contact {
-    display: flex;
-    gap: 12px;
-    align-items: flex-start;
-}
-
-.footer-label {
-    font-size: 12px;
-    opacity: 0.7;
-    margin-bottom: 5px;
-    color: #FFFFFF;
-}
-
-.footer-contact a,
-.footer-contact p {
-    color: #FFFFFF;
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: 500;
-    margin: 0;
-}
-
-.footer-contact a:hover {
-    text-decoration: underline;
-}
-
-.footer-copy {
-    text-align: center;
-    opacity: 0.7;
-    font-size: 14px;
-    margin-top: 20px;
-}
-
-@media (min-width: 768px) {
-    .header-inner {
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: center;
-        padding: 20px 0;
-    }
-    
-    .logo {
-        text-align: left;
-    }
-    
-    .main-nav .nav-list {
-        flex-direction: row;
-        gap: 20px;
-    }
-    
-    .header-contacts {
-        flex-direction: row;
-        font-size: 14px;
-    }
-    
-    .hero-section {
-        padding: 120px 0 80px;
-    }
-    
-    .hero-inner {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 40px;
-        align-items: center;
-    }
-    
-    .hero-title {
-        font-size: 36px;
-    }
-    
-    .form-row {
-        flex-direction: row;
-    }
-    
-    .submit-btn {
-        width: auto;
-    }
-    
-    .tech-grid {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 30px;
-    }
-    
-    .footer-content {
-        grid-template-columns: repeat(4, 1fr);
-        gap: 20px;
-    }
-    
-    .footer-title {
-        font-size: 28px;
-    }
-}
-
-@media (min-width: 1280px) {
-    .hero-title {
-        font-size: 48px;
-    }
-    
-    .section-title {
-        font-size: 36px;
-    }
-    
-    .tech-grid {
-        grid-template-columns: 1fr 1fr 300px;
-    }
-    
-    .footer-content {
-        gap: 40px;
-    }
-    
-    .footer-title {
-        font-size: 32px;
-        margin-bottom: 40px;
-    }
-    
-    .footer-contact a,
-    .footer-contact p {
-        font-size: 16px;
-    }
 }
