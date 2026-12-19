@@ -18,7 +18,6 @@ body {
     flex-direction: column;
     min-height: 100%;
     font-family: "Inter", sans-serif;
-    color: #1F3F68;
 }
 
 main {
@@ -52,7 +51,7 @@ main {
 .logo {
     font-size: 20px;
     font-weight: 700;
-    color: #1F3F68;
+    color: rgb(48 111 245 / 255);
 }
 
 .main-nav .nav-list {
@@ -63,13 +62,9 @@ main {
 
 .main-nav .nav-list a {
     text-decoration: none;
-    color: #1F3F68;
     font-weight: 500;
     transition: color 0.2s;
-}
-
-.main-nav .nav-list a:hover {
-    color: #5A98D0;
+    all: unset;
 }
 
 .header-contacts {
@@ -79,7 +74,7 @@ main {
 }
 
 .header-contacts a {
-    color: #1F3F68;
+    color: rgb(48 111 245 / 255);
     text-decoration: none;
 }
 
@@ -90,7 +85,7 @@ main {
 
 .hero-inner {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
     gap: 40px;
     align-items: center;
 }
@@ -104,18 +99,16 @@ main {
 .hero-title {
     font-size: 48px;
     line-height: 1.2;
-    color: #1F3F68;
 }
 
 .highlight {
-    color: #5A98D0;
+    color: rgb(48 111 245 / 255);
     font-weight: 700;
 }
 
 .hero-subtitle {
     font-size: 16px;
     line-height: 26px;
-    color: #1F3F68;
 }
 
 .hero-form {
@@ -130,7 +123,6 @@ main {
     font-size: 20px;
     font-weight: 600;
     margin-bottom: 20px;
-    color: #1F3F68;
 }
 
 .form-row {
@@ -149,19 +141,19 @@ main {
 .form-field label {
     font-size: 14px;
     font-weight: 500;
-    color: #1F3F68;
+    color: rgb(102 112 133 / 255);
 }
 
 .form-input {
     padding: 12px 15px;
-    border: 1px solid #356EAD;
-    border-radius: 10px;
+    border: none;
+    border-bottom: 1px solid #000;
     font-size: 16px;
     font-family: "Inter", sans-serif;
 }
 
 .submit-btn {
-    background: #5A98D0;
+    background: rgb(48 111 245 / 255);
     color: #FFFFFF;
     padding: 15px 30px;
     border: none;
@@ -174,7 +166,7 @@ main {
 }
 
 .submit-btn:hover {
-    background: #4a88c0;
+    background: rgb(48 111 245 / 255);
 }
 
 .hero-image img {
@@ -184,7 +176,7 @@ main {
 }
 
 .site-footer {
-    background: #1F3F68;
+    background: rgb(16 24 40 / 255);
     color: #FFFFFF;
     padding: 20px 0;
     margin-top: auto;
