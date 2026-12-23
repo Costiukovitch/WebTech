@@ -14,7 +14,7 @@
             
                 <a class="logo" href="#">IT WEBSITE</a>
 
-            <nav class="main-navigation">
+            <nav class="main-navigation" id="main-navigation">
                 <ul>
                     <li><a href="#services">Services</a></li>
                     <li><a href="#media">Media</a></li>
@@ -58,33 +58,32 @@
                         Leave your contacts and we will call you back within 30 minutes
                     </h2>
 
-                    <div>
-                        <label for="hero-phone">Phone number</label>
-                        <input
-                            id="hero-phone" type="tel" name="phone"
-                        >
-                    </div>
+                    <div class="form-inputs">
+                        <div class="form-field">
+                            <label for="hero-phone">Phone number</label>
+                            <input
+                                id="hero-phone" type="tel" name="phone"
+                            >
+                        </div>
 
-                    <div>
-                        <label for="hero-name">Full name</label>
-                        <input
-                            id="hero-name" type="text" name="name"
-                        >
-                    </div>
+                        <div class="form-field">
+                            <label for="hero-name">Full name</label>
+                            <input
+                                id="hero-name" type="text" name="name"
+                            >
+                        </div>
 
-                    <button type="submit">
-                        Get<br>
-                        consultation
-                    </button>
+                        <button type="submit">
+                            Get<br>
+                            consultation
+                        </button>
+                    </div>
 
                 </form>
 
             </div>
-
-            <div class="hero-image">
-                <img src="src/assets/img/column-left.webp" alt="Mobile applications">
-                <img src="src/assets/img/column-right.webp" alt="Mobile applications">
-            </div>
+            
+            <div class="hero-image"></div>
 
         </section>
 
@@ -130,6 +129,330 @@
         </section>
 
         <hr>
+
+        <section class="industries-section" id="cases">
+
+            <h2>
+                Developed more than <span class="highlighter">100</span><br>
+                projects in <span class="highlighter">15</span> industries
+            </h2>
+
+            <div class="industries-list">
+
+                <ul class="industries-column">
+                    <li>Social media</li>
+                    <li>Fitness and sport</li>
+                    <li>Bank</li>
+                    <li>Construction</li>
+                    <li>Game projects</li>
+                </ul>
+
+                <ul class="industries-column">
+                    <li>Education</li>
+                    <li>Auto, transport</li>
+                    <li>Medicine, health</li>
+                    <li>Restaurants, food delivery</li>
+                    <li>Marketplaces</li>
+                </ul>
+
+                <ul class="industries-column">
+                    <li>AR technology</li>
+                    <li>TV series</li>
+                    <li>Startups</li>
+                    <li>Religion</li>
+                    <li>Online courses</li>
+                </ul>
+
+            </div>
+
+        </section>
+
+        <hr>
+
+        <section class="projects-section">
+
+            <div class="projects-intro">
+
+                <h2>Projects we are proud of</h2>
+
+                <p>
+                    Our software development company is truly proud of the wonderful
+                    clients we have worked with. We enjoy a long-term partnership
+                </p>
+
+            </div>
+
+            <nav class="projects-navigation">
+                <ul>
+                    <li><a href="#i-teka">I-teka</a></li>
+                    <li><a href="#dauletteen">Dauletteen</a></li>
+                    <li><a href="#guru-bosch">Guru Bosch</a></li>
+                    <li><a href="#santo">Santo</a></li>
+                    <li><a href="#home-credit-bank">Home Credit Bank</a></li>
+                    <li><a href="#bi-partners">BI Partners</a></li>
+                    <li><a href="#europharma">Europharma</a></li>
+                </ul>
+
+                <a href="#all-projects">View 100 more projects</a>
+            </nav>
+
+            <article class="project-card" id="i-teka">
+
+                <div class="project-description">
+
+                    <h3>I-teka</h3>
+
+                    <p>
+                        The application is designed to search for drugs by availability
+                        in pharmacies in cities. During quarantine, the application
+                        helped many people, which gives more value.
+                    </p>
+
+                    <p>
+                        Business analysis <span class="highlighter">/</span> iOS <span class="highlighter">/</span> Android <span class="highlighter">/</span> QA <span class="highlighter">/</span> UI/UX Design
+                    </p>
+
+                    <ul>
+                        <li>Kazakhstan</li>
+                        <li>Medicine</li>
+                    </ul>
+
+                    <dl>
+                        <div>
+                            <dt>400%</dt>
+                            <dd>User Growth</dd>
+                        </div>
+
+                        <div>
+                            <dt>+ 200 000</dt>
+                            <dd>Active Users</dd>
+                        </div>
+                    </dl>
+
+                    <ul class="app-links">
+                        <li>App Store</li>
+                        <li>Google Play</li>
+                    </ul>
+
+                </div>
+
+                <div class="project-image">
+                    <img src="static\img\phone.jpg" alt="I-teka application">
+                </div>
+
+            </article>
+
+        </section>
+
+        <hr>
+
+        <section class="discussion-section">
+
+            <article class="discussion-description">
+
+                <h2>Let's discuss<br>Your project</h2>
+
+                <p>
+                    Let's figure out how to create an effective application,
+                    its cost and terms of its development
+                </p>
+
+            </article>
+
+            <form class="discussion-form" action="#" method="post">
+
+                <label for="discussion-phone">Best phone number</label>
+                <input id="discussion-phone" type="tel" name="phone">
+
+                <label for="discussion-name">Full name</label>
+                <input id="discussion-name" type="text" name="name">
+
+                <button type="submit">Discuss the project</button>
+
+            </form>
+
+        </section>
+
+        <hr>
+
+        <section class="stages-section" id="media">
+
+            <h2>Application Development Stages</h2>
+
+            <div class="stages-list">
+
+                <article class="stage-item">
+                    <h3>Analysis</h3>
+                    <p>
+                        We write technical specifications for development,
+                        taking into account the business processes and technologies
+                        of the customer and the needs of users.
+                    </p>
+                </article>
+
+                <article class="stage-item">
+                    <h3>Design</h3>
+                    <p>
+                        We adapt the customer's corporate identity to the platform
+                        guidelines. We draw convenient and understandable interfaces.
+                    </p>
+                </article>
+
+                <article class="stage-item">
+                    <h3>Development</h3>
+                    <p>
+                        We create an extensible architecture, write clean and stable
+                        code. We integrate with customer technologies.
+                    </p>
+                </article>
+
+                <article class="stage-item">
+                    <h3>Testing</h3>
+                    <p>
+                        We carry out functional testing and do bug fixes.
+                        We adapt the application to different phone resolutions.
+                    </p>
+                </article>
+
+                <article class="stage-item">
+                    <h3>Launching</h3>
+                    <p>
+                        We design the application page and publish it in the
+                        App Store and Google Play stores.
+                    </p>
+                </article>
+
+                <article class="stage-item">
+                    <h3>Support</h3>
+                    <p>
+                        We monitor the stability of the application, update it
+                        for new devices and versions of iOS and Android.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <hr>
+
+        <section class="team-section">
+
+            <article class="team-description">
+
+                <h2>Our team</h2>
+
+                <p>
+                    Thousand is a full-cycle digital production company with its own
+                    product analytics, design, web and mobile development.
+                </p>
+
+                <dl class="team-statistics">
+
+                    <div>
+                        <dt>28</dt>
+                        <dd>team members</dd>
+                    </div>
+
+                    <div>
+                        <dt>+100</dt>
+                        <dd>projects</dd>
+                    </div>
+
+                    <div>
+                        <dt>7 years</dt>
+                        <dd>in IT sphere</dd>
+                    </div>
+
+                </dl>
+
+                <p>
+                    All the necessary specialists - from a designer to a tester -
+                    are on our staff. We hire the best specialists in the market.
+                    It's expensive but worth it
+                </p>
+
+            </article>
+
+            <div class="team-image">
+                <img src="static\img\team.png" alt="Our team">
+            </div>
+
+        </section>
+
+        <hr>
+
+        <section class="book-section">
+
+            <article class="book-description">
+
+                <h2>
+                    Get the book for free by leaving<br>
+                    your contacts
+                </h2>
+
+                <form class="book-form" action="#" method="post">
+
+                    <label for="book-phone">Phone number</label>
+                    <input id="book-phone" type="tel" name="phone">
+
+                    <label for="book-name">Your full name</label>
+                    <input id="book-name" type="text" name="name">
+
+                    <label for="book-email">email</label>
+                    <input id="book-email" type="email" name="email">
+
+                    <button type="submit">Send me e-book to my mail</button>
+
+                </form>
+
+            </article>
+
+            <div class="book-image">
+                <img src="static\img\book.jpg" alt="Book">
+            </div>
+
+        </section>
+
+        <hr>
+
+        <section class="faq-section" id="faq">
+
+            <h2>FAQ</h2>
+
+            <div class="faq-content">
+
+                <div class="faq-questions">
+
+                    <article class="faq-question">
+                        <h3>What is the cost of a mobile application?</h3>
+                        <button type="button">+</button>
+                        <p>Answer.</p>
+                    </article>
+
+                    <article class="faq-question">
+                        <h3>Do you provide a guarantee for the mobile application?</h3>
+                        <button type="button">+</button>
+                        <p>Answer.</p>
+                    </article>
+
+                    <article class="faq-question">
+                        <h3>How long will development take?</h3>
+                        <button type="button">+</button>
+                        <p>Answer.</p>
+                    </article>
+
+                    <article class="faq-question">
+                        <h3>I will not tell my idea, do you guarantee confidentiality?</h3>
+                        <button type="button">+</button>
+                        <p>Answer.</p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
 
     </main>
 
