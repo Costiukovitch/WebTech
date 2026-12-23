@@ -3,107 +3,170 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>THOUSAND — Mobile Development</title>
+    <title>IT Website</title>
     <link rel="stylesheet" href="src/assets/styles/style.css">
 </head>
+
 <body>
     <header class="site-header">
-        <div class="container header-inner">
-            <div class="logo">THOUSAND</div>
+
+        <div class="header-container">
             
-            <nav class="main-nav" aria-label="Главное меню">
-                <ul class="nav-list">
-                    <li><a href="#">Services</a></li>
-                    <li><a href="#">Media</a></li>
-                    <li><a href="#">Cases</a></li>
-                    <li><a href="#">FAQ</a></li>
-                    <li><a href="contacts.html">Contacts</a></li>
+                <a class="logo" href="#">IT WEBSITE</a>
+
+            <nav class="main-navigation">
+                <ul>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#media">Media</a></li>
+                    <li><a href="#cases">Cases</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contacts">Contacts</a></li>
                 </ul>
             </nav>
-            
+
             <div class="header-contacts">
-                <a href="tel:+77072548147">+7 (707) 254 81 47</a>
-                <a href="tel:+77783959026">+7 (778) 395 90 26</a>
-                <a href="mailto:thousanditcompany@gmail.com">thousanditcompany@gmail.com</a>
+                <a href="tel:+71111111111">+7 (111) 111 11 11</a>
+                <a href="tel:+71111111111">+7 (111) 111 11 11</a>
+                <a href="mailto:itcompany@gmail.com">itcompany@gmail.com</a>
             </div>
+
         </div>
+
     </header>
 
     <main>
         <section class="hero-section">
-            <div class="hero-bg-columns" aria-hidden="true">
-                <div class="bg-column bg-column-left"></div>
-                <div class="bg-column bg-column-right"></div>
+
+            <div class="hero-content">
+
+                <article class="hero-description">
+
+                    <h1>
+                        Development of <span class="highlighter">mobile applications</span> and <span class="highlighter">web services</span> of any complexity
+                    </h1>
+
+                    <p>
+                        We create mobile applications for iOS, Android that transfer
+                        your business to mobile applications of your customers' devices
+                    </p>
+
+                </article>
+
+                <form class="hero-form" action="#" method="post">
+
+                    <h2>
+                        Leave your contacts and we will call you back within 30 minutes
+                    </h2>
+
+                    <div>
+                        <label for="hero-phone">Phone number</label>
+                        <input
+                            id="hero-phone" type="tel" name="phone"
+                        >
+                    </div>
+
+                    <div>
+                        <label for="hero-name">Full name</label>
+                        <input
+                            id="hero-name" type="text" name="name"
+                        >
+                    </div>
+
+                    <button type="submit">
+                        Get<br>
+                        consultation
+                    </button>
+
+                </form>
+
             </div>
 
-            <div class="container hero-inner">
-                <div class="hero-content">
-                    <h1 class="hero-title">
-                        Development of <span class="highlight">mobile applications</span> and <span class="highlight">web services</span> of any complexity
-                    </h1>
-                    <p class="hero-subtitle">
-                        We create mobile applications for iOS, Android that transfer your business to mobile applications of your customers' devices
-                    </p>
-                    
-                    <div class="hero-form">
-                        <h2 class="form-title">Leave your contacts and we will call you back within 30 minutes</h2>
-                        <form action="#" class="form-row">
-                            <div class="form-field">
-                                <label for="phone">Phone number</label>
-                                <input type="tel" id="phone" class="form-input" placeholder="+7 (702) 517-11-98">
-                            </div>
-                            <div class="form-field">
-                                <label for="name">Full name</label>
-                                <input type="text" id="name" class="form-input" placeholder="Агдиль">
-                            </div>
-                            <button type="submit" class="submit-btn">Get consultation</button>
-                        </form>
-                    </div>
-                </div>
-                
-                <!-- <div class="hero-image">
-                    <img src="src/assets/img/hero-phones.jpg" alt="Мобильные приложения">
-                </div> -->
+            <div class="hero-image">
+                <img src="src/assets/img/column-left.webp" alt="Mobile applications">
+                <img src="src/assets/img/column-right.webp" alt="Mobile applications">
             </div>
+
         </section>
+
+
+        <section class="development-section" id="services">
+
+            <article class="development-description">
+
+                <h2>Full development cycle</h2>
+
+                <p>We use proven technologies</p>
+
+                <h3>Web</h3>
+
+                <p>
+                    PHP<span class="highlighter"> /</span></span> Javascript<span class="highlighter"> /</span></span> Node.JS<span class="highlighter"> /</span></span> Web Socket<span class="highlighter"> /</span></span> Socket.io<span class="highlighter"> /</span></span> Vue.js<span class="highlighter"> /</span></span>
+                    Nuxt<span class="highlighter"> /</span></span> MySQL<span class="highlighter"> /</span></span> Laravel<span class="highlighter"> /</span></span> GO lang<span class="highlighter"> /</span></span> django<span class="highlighter"> /</span></span> Python
+                </p>
+
+                <h3>Mobile</h3>
+
+                <p>
+                    Swift<span class="highlighter"> /</span> Kotlin<span class="highlighter"> /</span> Alamofire<span class="highlighter"> /</span> Firebase<span class="highlighter"> /</span> CoreData<span class="highlighter"> /</span> Room<span class="highlighter"> /</span> Realm<span class="highlighter"> /</span>
+                    Coroutine<span class="highlighter"> /</span> RxJava<span class="highlighter"> /</span> RxSwift<span class="highlighter"> /</span> Unit Test<span class="highlighter"> /</span> Navigation
+                </p>
+
+            </article>
+
+            <aside class="services-list">
+
+                <ul>
+                    <li>iOS development <a href="#"><span class="highlighter arrow">></span></a></li>
+                    <li>Android development <a href="#"><span class="highlighter arrow">></span></a></li>
+                    <li>Web development <a href="#"><span class="highlighter arrow">></span></a></li>
+                    <li>UI/UX design <a href="#"><span class="highlighter arrow">></span></a></li>
+                    <li>Testing <a href="#"><span class="highlighter arrow">></span></a></li>
+                    <li>Launch <a href="#"><span class="highlighter arrow">></span></a></li>
+                    <li>IT consulting <a href="#"><span class="highlighter arrow">></span></a></li>
+                </ul>
+
+            </aside>
+
+        </section>
+
+        <hr>
+
     </main>
 
-    <footer class="site-footer">
-    <div class="container footer-inner">
-        <h3 class="footer-title">IT WEBSITE</h3>
-        
-        <div class="footer-content">
-            <div class="footer-contact">
-                <div>
-                    <p class="footer-label">Contact nums</p>
-                    <a href="tel:+77783959026">+7 (778) 395 90 26</a>
-                </div>
+    <footer class="site-footer" id="contacts">
+
+        <div class="footer-container">
+
+            <h2>IT WEBSITE</h2>
+
+            <div class="footer-contacts">
+
+                <section class="footer-contact">
+                    <h3>Contact nums</h3>
+                    <p>+7 (778) 395 90 26</p>
+                </section>
+
+                <section class="footer-contact">
+                    <h3>Post</h3>
+                    <p>mail@mail.com</p>
+                </section>
+
+                <section class="footer-contact">
+                    <h3>Address</h3>
+                    <p>City city, street st. 90</p>
+                </section>
+
+                <section class="footer-contact">
+                    <h3>Leave a request</h3>
+                    <p>Leave a request</p>
+                </section>
+
             </div>
-            
-            <div class="footer-contact">
-                <div>
-                    <p class="footer-label">Post</p>
-                    <a href="mailto:mail@mail.com">mail@mail.com</a>
-                </div>
-            </div>
-            
-            <div class="footer-contact">
-                <div>
-                    <p class="footer-label">Address</p>
-                    <p>City city, steet st. 90</p>
-                </div>
-            </div>
-            
-            <div class="footer-contact">
-                <div>
-                    <p class="footer-label">Leave a request</p>
-                    <a href="#discuss">Leave a request</a>
-                </div>
-            </div>
+
+            <p class="footer-note">We work throughout world</p>
+
         </div>
-        
-        <p class="footer-copy">We work throughout world</p>
-    </div>
-</footer>
+
+    </footer>
 </body>
 </html>
