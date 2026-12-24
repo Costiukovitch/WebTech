@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    background: #2e353d;
+}
+.menuButton{
+    width: 150px;
+    padding: 15px;
+    margin: 10px;
+    color: white;
+    background: #007b32;
+    text-align: center;
+    cursor: pointer;
+}
+.menuButton:hover{
+    background: #009641;
+}
+.schetvalue {
+    text-align: center;
+    color: white;
+    margin-top:10px;
+}
+#game{
+    border-collapse: collapse;
+    margin: 2% auto 0;
+}
+#menu{
+    display: flex;
+    justify-content: center;
+}
+td.cell{
+    width: 20px;
+    height: 20px;
+    border: 1px dotted #eee;
+    border-collapse: collapse;
+}
+/* Поменял сам, а то че это яблоко зеленое */
+.food{
+    background: #9b0013;
+}
+.snakeBody{
+    background: #e5e5e5;
+}
+.snakeHead{
+    background: #00d021;
+}
+.disabled {
+    background: #7c7c7c;
+}
+.disabled:hover{
+    background: #7c7c7c;
+}
+/* Добавил */
+#score {
+    text-align: center;
+    color: white;
+    font-size: 24px;
+    font-weight: 700;
+    margin: 20px 0 10px;
+    padding: 10px 20px;
+    background: #1a1f26;
+    border-radius: 8px;
+    display: inline-block;
+    min-width: 150px;
+}
+
+#game-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
