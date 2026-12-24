@@ -313,7 +313,7 @@ img {
     font-size: 11px;
 }
 
-@media (max-width: 1440px) {
+@media (max-width: 1439px) {
 
     .site-header {
         padding: 16px 16px 0;
