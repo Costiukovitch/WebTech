@@ -72,10 +72,15 @@ var TicTacToe = {
           // изменение статуса игры
           _this.setGameEndStatus();
 
-          setTimeout(function () {
-            alert('Конец игры');
-          });
-          return;
+          if (_this.checkForWin()) {
+            // изменение статуса игры, а то тут можно и вничью сыграть, хотя выиграл
+            _this.setGameEndStatus();
+          } else {
+            setTimeout(function () {
+              alert('Конец игры');
+            });
+            return;
+          }
         } // проверка статуса игры
 
 

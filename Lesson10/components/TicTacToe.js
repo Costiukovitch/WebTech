@@ -73,10 +73,16 @@ export const TicTacToe = {
           // изменение статуса игры
           this.setGameEndStatus()
 
-          setTimeout(() => {
-            alert('Конец игры')
-          })
-          return
+          if (this.checkForWin()) {
+            // изменение статуса игры, а то тут можно и вничью сыграть, хотя выиграл
+            this.setGameEndStatus()
+          }
+          else{
+            setTimeout(() => {
+              alert('Конец игры')
+            })
+            return
+          }          
         }
 
         // проверка статуса игры
